@@ -1,6 +1,6 @@
 # 智能实验室预约系统（FastAPI + LangGraph）
 
-按 B 站课程《【AI项目实战】FastAPI + LangGraph 从零开发智能实验室预约系统》的完整路线实现的全栈项目：业务系统 → AI 对话 → RAG → Tool Calling → LangGraph Agent → SSE 过程可见。
+业务系统 → AI 对话 → RAG → Tool Calling → LangGraph Agent → SSE 过程可见。
 
 ## 技术栈
 
